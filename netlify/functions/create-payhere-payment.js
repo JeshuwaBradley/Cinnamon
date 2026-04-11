@@ -12,7 +12,7 @@ exports.handler = async (event) => {
     const body = JSON.parse(event.body || "{}");
     const cart = body.cart || [];
     const customer = body.customer || {};
-	console.log(cart);
+	const shipping = Number(body.shipping || 0);
 
     // Recalculate on server, never trust browser totals
     let subtotal = 0;

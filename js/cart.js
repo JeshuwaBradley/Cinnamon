@@ -283,7 +283,7 @@ function renderCart() {
 
             // Store shipping result for checkout
             localStorage.setItem('shippingCalculation', JSON.stringify(shippingResult));
-            1
+            
         } else {
             // Cart is empty
             const emptyEl = document.createElement("div");
