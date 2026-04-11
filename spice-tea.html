@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Tea | JBK Cinnamon</title>
+    <link rel="stylesheet" href="css/spice-tea.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Minimal Header (match your site nav as needed) -->
+    <header class="site-header">
+        <nav class="container nav" aria-label="Main Navigation">
+            <a class="brand" href="/">JBK Cinnamon</a>
+            <ul class="nav-links">
+                <li><a class="active" aria-current="page" href="/">Home</a></li>
+                <li><a href="/products">Shop</a></li>
+
+                <li class="dropdown">
+                    <a href="#">Products <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/ceylon-cinnamon">Ceylon Cinnamon</a></li>
+                        <li><a href="/ceylon-pepper">Ceylon Pepper</a></li>
+                        <li><a href="/ceylon-cardamom">Ceylon Cardamom</a></li>
+                        <li><a href="/spice-tea">Spice Tea</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Recipes <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/cinnamon-roll">Cinnamon Rolls</a></li>
+                        <li><a href="/cinnamon-buns.html">Cinnamon Buns</a></li>
+                        <li><a href="/cinnamon-snickerdoodle">Cinnamon Snickerdoodles</a></li>
+                        <li><a href="/pumpkin-cinnamon-roll.html">Pumpkin Cinnamon Rolls</a></li>
+                        <li><a href="/cardamom-tea.html">Cardamom Tea</a></li>
+                        <li><a href="/cacio-e-pepe.html">Cacio E Pepe</a></li>
+                        <li><a href="/ginger-cinnamon-weight-loss-drink.html">Ginger Cinnamon Drink</a></li>
+                        <li><a href="/czech-cinnamon-braid.html">Czech Cinnamon Braid</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="/wholesale">Wholesale</a></li>
+                <li><a href="/contact">Contact</a></li>
+
+                <li>
+                    <a href="/cart2"><i class="fa-solid fa-cart-shopping"></i> Cart
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="spice-tea-page">
+        <!-- Product Header -->
+        <header class="product-intro">
+            <div class="container">
+                <div class="intro-content">
+                    <h1 class="product-name">Spice Tea</h1>
+                    <p class="product-subtitle">An artisanal blend of premium black tea and rare spices</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content container">
+            <div class="product-layout">
+                <!-- Left Column - Product Info -->
+                <div class="product-info">
+                    <!-- Product Image -->
+                    <div class="product-image">
+                        <div class="image-frame">
+                            <img src="images/spice-tea.png" alt="Spice Tea Blend">
+                        </div>
+                    </div>
+
+                    <!-- Ingredients -->
+                    <!-- <section class="ingredients-section">
+                        <h2 class="section-title"><i class="fas fa-seedling"></i> Ingredients</h2>
+                        <div class="ingredients-list">
+                            <div class="ingredient-item">
+                                <span class="ingredient-name">BOP Black Tea</span>
+                            </div>
+                            <div class="ingredient-item">
+                                <span class="ingredient-name">Dry Ginger</span>
+                            </div>
+                            <div class="ingredient-item">
+                                <span class="ingredient-name">Cardamom</span>
+                            </div>
+                            <div class="ingredient-item">
+                                <span class="ingredient-name">Cinnamon</span>
+                            </div>
+                            <div class="ingredient-item">
+                                <span class="ingredient-name">Cloves</span>
+                            </div>
+                            <div class="ingredient-item">
+                                <span class="ingredient-name">Pepper</span>
+                            </div>
+                            <div class="ingredient-item">
+                                <span class="ingredient-name">Star Anise</span>
+                            </div>
+                        </div>
+                    </section> -->
+
+                    <!-- Ingredients Section -->
+                    <section class="ingredients-section">
+                        <h2 class="section-title"><i class="fas fa-seedling"></i> Ingredients</h2>
+                        <div class="ingredients-grid">
+                            <div class="ingredient-card">
+                                <div class="ingredient-icon">
+                                    <img src="https://images.unsplash.com/photo-1627894005862-b5dd9e7087ff?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                        alt="Black Tea">
+                                </div>
+                                <span class="ingredient-name">BOP Black Tea</span>
+                            </div>
+                            <div class="ingredient-card">
+                                <div class="ingredient-icon">
+                                    <img src="https://tse3.mm.bing.net/th/id/OIP.B-XTaCwOzpPNqncgVBQwkAHaHa?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                        alt="Ginger">
+                                </div>
+                                <span class="ingredient-name">Dry Ginger</span>
+                            </div>
+                            <div class="ingredient-card">
+                                <div class="ingredient-icon">
+                                    <img src="https://tse4.mm.bing.net/th/id/OIP.2v4fuW_UfDlL7vPJppbgpAHaHa?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                        alt="Cardamom">
+                                </div>
+                                <span class="ingredient-name">Cardamom</span>
+                            </div>
+                            <div class="ingredient-card">
+                                <div class="ingredient-icon">
+                                    <img src="https://tse1.mm.bing.net/th/id/OIP.8wn54WNfhZxMrwvqXi_5hgAAAA?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                        alt="Cinnamon">
+                                </div>
+                                <span class="ingredient-name">Cinnamon</span>
+                            </div>
+                            <div class="ingredient-card">
+                                <div class="ingredient-icon">
+                                    <img src="https://tse4.mm.bing.net/th/id/OIP.H69Daz-9xWWkhFJmq3bkAwHaHa?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                        alt="Cloves">
+                                </div>
+                                <span class="ingredient-name">Cloves</span>
+                            </div>
+                            <div class="ingredient-card">
+                                <div class="ingredient-icon">
+                                    <img src="https://th.bing.com/th/id/OIP.Rr0fwd7U9Z9Wu5X0eZv_BgHaHa?o=7&cb=ucfimg2&rm=3&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                        alt="Pepper">
+                                </div>
+                                <span class="ingredient-name">Pepper</span>
+                            </div>
+                            <div class="ingredient-card">
+                                <div class="ingredient-icon">
+                                    <img src="https://tse1.mm.bing.net/th/id/OIP.Sf9wVRkfybnJqlcVy-3WNgHaHa?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                        alt="Star Anise">
+                                </div>
+                                <span class="ingredient-name">Star Anise</span>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- CTA Buttons -->
+                    <div class="action-buttons">
+                        <a href="/products" class="btn btn-primary">
+                            <i class="fas fa-store"></i> View All Products
+                        </a>
+                        <a href="/contact" class="btn btn-outline">
+                            <i class="fas fa-handshake"></i> Wholesale Inquiry
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column - Story and Details -->
+                <div class="product-details">
+                    <!-- Product Story -->
+                    <section class="story-section">
+                        <h2 class="section-title"><i class="fas fa-history"></i> The Story</h2>
+                        <div class="story-content">
+                            <p>Our Spice Tea begins with premium <strong>BOP black tea</strong> from the misty highlands
+                                of Sri Lanka, where leaves are hand-plucked at dawn by skilled harvesters.</p>
+
+                            <p>The journey continues to the <strong>cinnamon gardens in the Southern district</strong>,
+                                where the finest Ceylon cinnamon is harvested. This true Ceylon cinnamon has a delicate,
+                                sweet warmth that perfectly complements the bold black tea without overpowering it.</p>
+
+                            <p>To this foundation, we add <strong>dry ginger</strong> from the lush tropical forests,
+                                providing a gentle heat that awakens the senses. <strong>Cardamom pods</strong> from the
+                                misty hillsides lend their citrusy notes, while <strong>cloves</strong> from the spice
+                                islands contribute their distinctive aroma and warmth.</p>
+
+                            <p>The blend is rounded out with <strong>peppercorns</strong> that add a subtle pungency,
+                                and <strong>star anise</strong> that imparts a sweet licorice note. This recipe has been
+                                perfected over three generations, balancing each component so that no single spice
+                                dominates, but rather creates a harmonious symphony of flavors.</p>
+                        </div>
+                    </section>
+
+                    <!-- Brewing Guide -->
+                    <section class="brewing-section">
+                        <h2 class="section-title"><i class="fas fa-mug-hot"></i> Brewing Guide</h2>
+                        <div class="brewing-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h3>Measure</h3>
+                                    <p>Use 1/2 teaspoon per 200ml(6.7 oz) cup of water</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h3>Boil</h3>
+                                    <p>Boil the water with the tea.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h3>Enjoy</h3>
+                                    <p>Strain and enjoy plain or with honey/sugar or with a little vanilla.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Wholesale Section -->
+                    <section class="wholesale-section">
+                        <div class="wholesale-content">
+                            <h3><i class="fas fa-industry"></i> Wholesale Available</h3>
+                            <p>For cafés, restaurants, and retailers interested in our Spice Tea, we offer competitive
+                                wholesale pricing and custom packaging options.</p>
+                            <a href="/contact" class="btn btn-secondary">
+                                Contact for Wholesale
+                            </a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer__grid">
+            <div>
+                <h3>JBK Cinnamon</h3>
+                <p>Premium Ceylon cinnamon and spices from Sri Lanka.</p>
+            </div>
+            <nav aria-label="Footer">
+                <ul class="footer-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/products">Shop</a></li>
+                    <li><a href="/ceylon-cinnamon" aria-current="page">Ceylon Cinnamon</a></li>
+                    <li><a href="/ceylon-pepper" aria-current="page">Ceylon Pepper</a></li>
+                    <li><a href="/ceylon-cardamom" aria-current="page">Ceylon Cardamom</a></li>
+                    <li><a href="/spice-tea">Spice Tea</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                    <li><a href="/wholesale">Wholesale</a></li>
+                </ul>
+            </nav>
+            <nav aria-label="Footer">
+                <ul class="footer-links">
+                    <li><a href="/cinnamon-roll">Cinnamon Rolls</a></li>
+                    <li><a href="/cinnamon-buns.html">Cinnamon Buns</a></li>
+                    <li><a href="/cinnamon-snickerdoodle">Cinnamon Snickerdoodles</a></li>
+                    <li><a href="/pumpkin-cinnamon-roll">Pumpkin Cinnamon Rolls</a></li>
+                    <li><a href="/cardamom-tea.html">Cardamom Tea</a></li>
+                    <li><a href="/cacio-e-pepe.html">Cacio E Pepe</a></li>
+                    <li><a href="/ginger-cinnamon-weight-loss-drink.html">Ginger Cinnamon Drink</a></li>
+                    <li><a href="/czech-cinnamon-braid.html">Czech Cinnamon Braid</a></li>
+                </ul>
+            </nav>
+            <div class="footer__meta">
+                <p>Email: <a href="mailto:jeshuwabradley@gmail.com">jeshuwabradley@gmail.com</a></p>
+                <p>Phone: <a href="tel:+94770504706">+94 77 050 4706</a></p>
+                <p>Colombo, Sri Lanka</p>
+
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/1D1isGYppg/" aria-label="Facebook" class="social-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5a3.5 3.5 0 0 1 3.8-3.9c1.1 0 2.3.2 2.3.2v2.5H15c-1.4 0-1.8.9-1.8 1.8V12H17l-.5 3h-2.3v7A10 10 0 0 0 22 12" />
+                        </svg>
+                    </a>
+
+                    <a href="https://www.instagram.com/jbk_cinnamon/" aria-label="Instagram" class="social-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5A3.5 3.5 0 1 0 15.5 12 3.5 3.5 0 0 0 12 8.5zm6.4-.9a1.1 1.1 0 1 0-1.1-1.1 1.1 1.1 0 0 0 1.1 1.1z" />
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2025 JBK Cinnamon — All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Add subtle animation to ingredients
+            const ingredients = document.querySelectorAll('.ingredient-item');
+            ingredients.forEach((item, index) => {
+                item.style.animationDelay = `${index * 0.1}s`;
+                item.classList.add('animate-in');
+            });
+        });
+    </script>
+
+
+    <script src="js/nav.js"></script>
+    <script src="https://kit.fontawesome.com/42d4c8c9bc.js" crossorigin="anonymous"></script>
+
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

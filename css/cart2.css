@@ -3,6 +3,7 @@
     --ink: #2b2b2b;
     --muted: #6b6b6b;
     --cinnamon: #b86b35;
+    --cinnamon-disabled: #d4b08d;
     --cinnamon-dark: #8f5227;
     --sand: #f4e7d6;
     --card: #ffffff;
@@ -250,6 +251,10 @@ h2 {
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
+.cart-summary #savings-outer {
+    color: var(--cinnamon);
+}
+
 .cart-summary h3 {
     margin-top: 0;
     color: #a0321e;
@@ -258,6 +263,22 @@ h2 {
 .cart-summary p {
     font-size: 1.1rem;
     margin: 0.5rem 0;
+}
+
+.strike-through {
+    text-decoration: line-through;
+    color: #686868;
+    margin-right: 8px;
+}
+
+.reduced-price {
+    font-weight: bold;
+    color: var(--cinnamon);
+}
+
+/* Optional: hide original shipping when same as reduced */
+.hidden {
+    display: none !important;
 }
 
 /* Cart Item Styles */
@@ -366,8 +387,49 @@ form button {
     transition: background 0.3s;
 }
 
+.submit:disabled {
+    background-color: var(--cinnamon-disabled);
+}
+
 form button:hover {
     background: #8b2617;
+}
+
+.form-check {
+    margin: 0.8rem 0;
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+    color: #333;
+    /* matches ink tone */
+}
+
+.form-check input[type="checkbox"] {
+    margin-right: 0.6rem;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #a0321e;
+    /* same as button */
+    border-radius: 4px;
+}
+
+.form-check label {
+    cursor: pointer;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-check a {
+    color: #a0321e;
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+.form-check a:hover {
+    color: #8b2617;
 }
 
 /* Responsive */
@@ -387,8 +449,8 @@ form button:hover {
 
 .footer__grid {
     display: grid;
-    grid-template-columns: 2fr 1.2fr 1.2fr;
-    gap: 24px;
+    grid-template-columns: 1.6fr 1fr 1.2fr 1.2fr;
+    gap: 40px;
     padding: 28px 20px;
     max-width: 1200px;
     margin: auto;
@@ -425,6 +487,35 @@ form button:hover {
     padding: 14px;
     color: var(--muted);
     font-size: 0.85rem;
+}
+
+.footer-social {
+    margin-top: 10px;
+    display: flex;
+    gap: 16px;
+}
+
+.social-icon {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: #555;
+    /* Modern dark grey */
+    stroke-width: 1.6;
+    fill: none;
+    transition: stroke 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover svg {
+    stroke: var(--cinnamon);
+    transform: scale(1.12);
 }
 
 /* Responsive Adjustments */

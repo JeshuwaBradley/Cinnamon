@@ -223,7 +223,7 @@ body {
 
 
 /* HERO */
-/* section.hero {
+section.hero {
     height: 60vh;
     margin: 0;
     display: flex;
@@ -242,7 +242,7 @@ body {
     position: absolute;
     inset: 0;
     background: rgba(0, 0, 0, 0.4);
-} */
+}
 
 /* HERO with Slideshow */
 /* HERO Base */
@@ -297,6 +297,7 @@ section.hero {
         opacity: 1;
     }
 }
+
 
 /* Dark overlay */
 .hero::after {
@@ -567,6 +568,12 @@ h2 {
     /* Add padding for small screens */
 }
 
+.cta-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 /* CTA Button */
 .cta-button button {
     background-color: #d2691e;
@@ -576,13 +583,23 @@ h2 {
     border: none;
     border-radius: 1.5rem;
     cursor: pointer;
-    margin-top: 15px;
+    margin: 15px 15px 0 15px;
     transition: background-color 0.3s ease;
+}
+
+.cta-button.secondary button {
+    background-color: white;
+    border: 2px solid #d2691e;
+    color: #d2691e;
 }
 
 .cta-button button:hover {
     background-color: #b45a1c;
     /* Slight hover effect */
+}
+
+.cta-button.secondary button:hover {
+    color: white;
 }
 
 /* Products Grid */
@@ -864,8 +881,8 @@ h2 {
 
 .footer__grid {
     display: grid;
-    grid-template-columns: 2fr 1.2fr 1.2fr;
-    gap: 24px;
+    grid-template-columns: 1.6fr 1fr 1.2fr 1.2fr;
+    gap: 40px;
     padding: 28px 20px;
     max-width: 1200px;
     margin: auto;
@@ -903,6 +920,36 @@ h2 {
     color: var(--muted);
     font-size: 0.85rem;
 }
+
+.footer-social {
+    margin-top: 10px;
+    display: flex;
+    gap: 16px;
+}
+
+.social-icon {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: #555;
+    /* Modern dark grey */
+    stroke-width: 1.6;
+    fill: none;
+    transition: stroke 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover svg {
+    stroke: var(--cinnamon);
+    transform: scale(1.12);
+}
+
 
 /* Responsive Adjustments */
 @media (max-width: 900px) {
@@ -953,5 +1000,208 @@ h2 {
     .contact-form button {
         padding: 10px;
         font-size: 0.9rem;
+    }
+}
+
+/* Popup overlay */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.popup-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Popup container */
+.popup-container {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    width: 90%;
+    max-width: 480px;
+    max-height: 93vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overflow: hidden;
+    transform: translateY(30px);
+    transition: transform 0.35s ease-out;
+}
+
+.popup-overlay.active .popup-container {
+    transform: translateY(0);
+}
+
+/* Overlay background */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    /* ensures gap from screen edges */
+    z-index: 9999;
+    overflow: hidden;
+}
+
+/* Popup header */
+.popup-header {
+    background: linear-gradient(135deg, var(--cinnamon), var(--cinnamon-dark));
+    color: white;
+    padding: 24px 28px;
+    text-align: center;
+    position: relative;
+}
+
+.popup-header h2 {
+    font-size: clamp(20px, 4vw, 26px);
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.popup-header p {
+    font-size: clamp(14px, 3.5vw, 17px);
+    opacity: 0.9;
+}
+
+/* Popup body */
+.popup-body {
+    padding: 26px;
+    text-align: center;
+}
+
+.popup-body p {
+    font-size: clamp(15px, 3.8vw, 18px);
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.highlight-text {
+    color: var(--cinnamon-dark);
+    font-weight: 700;
+    font-size: clamp(17px, 4vw, 20px);
+}
+
+.shipping-icon {
+    font-size: clamp(42px, 10vw, 55px);
+    margin-bottom: 18px;
+    color: var(--cinnamon);
+}
+
+/* Popup footer */
+.popup-footer {
+    padding: 0 26px 26px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.popup-btn {
+    padding: 14px 24px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: clamp(14px, 3.8vw, 16px);
+    cursor: pointer;
+    border: none;
+    min-width: 130px;
+    transition: all 0.3s ease;
+    flex: 1 1 calc(50% - 10px);
+    /* makes it responsive in row/column layouts */
+}
+
+.primary-btn {
+    background: var(--cinnamon);
+    color: white;
+}
+
+.primary-btn:hover {
+    background: var(--cinnamon-dark);
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: #f0f3ff;
+    color: var(--cinnamon);
+    border: 1px solid #d1dcff;
+}
+
+.secondary-btn:hover {
+    background: #e1e8ff;
+}
+
+/* Close button */
+.close-btn {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: rgba(255, 255, 255, 0.22);
+    color: white;
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s;
+}
+
+.close-btn:hover {
+    background: rgba(255, 255, 255, 0.32);
+}
+
+/* Small screen optimization */
+@media (max-width: 480px) {
+    .popup-container {
+        border-radius: 12px;
+        padding: 0;
+        width: 100%;
+        max-height: 95%;
+    }
+
+    .popup-header {
+        padding: 18px;
+    }
+
+    .popup-header h2 {
+        margin-bottom: 5px;
+    }
+
+    .popup-body {
+        padding: 18px;
+    }
+
+    .popup-body .shipping-icon {
+        margin: 0;
+    }
+
+    .popup-footer {
+        padding: 0 18px 18px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .popup-btn {
+        flex: 1 1 100%;
+        width: 100%;
+        min-width: unset;
     }
 }
