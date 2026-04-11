@@ -403,7 +403,7 @@ if (checkoutForm) {
                 country: country
             },
             notes: notes,
-            shippingCalculation: shippingCalculation
+            shippingCalculation: shippingCalculation.reduced
         };
 		console.log(payload);
 
