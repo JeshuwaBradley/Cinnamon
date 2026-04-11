@@ -403,9 +403,8 @@ if (checkoutForm) {
                 country: country
             },
             notes: notes,
-            shippingCalculation: shippingCalculation.reduced
+            shipping: shippingCalculation.reduced
         };
-		console.log(payload);
 
         try {
             const response = await fetch("/.netlify/functions/create-payhere-payment", {
